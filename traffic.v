@@ -38,7 +38,7 @@ always @(posedge clock)
 
 
 // Combinational logic: Output generation
-always @(*)
+    always @(state)
     case (state)
 
         s0: begin
